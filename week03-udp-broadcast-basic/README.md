@@ -52,8 +52,7 @@ BUFFER_SIZE = 1024
 
 ### 2. Run Listener(s) (Terminal 1, 2, 3, ...)
 
-```bash
-python listener.py
+```bash python listener.py
 ```
 
 Expected output:
@@ -66,9 +65,7 @@ Multiple listeners can run simultaneously; all will receive the same broadcast.
 
 ### 3. Run Broadcaster (Terminal N+1)
 
-```bash
-python broadcaster.py
-```
+```bash python broadcaster.py```
 
 Expected output:
 ```
